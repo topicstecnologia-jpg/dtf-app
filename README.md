@@ -45,42 +45,53 @@ O fluxo principal de uso da plataforma pode ser resumido nas seguintes etapas:
 
 ## 6. Tecnologias Utilizadas
 
-As tecnologias atualmente identificadas no projeto estao organizadas abaixo para facilitar manutencao e futuras atualizacoes.
+As tecnologias atualmente utilizadas no projeto estao organizadas abaixo para refletir a estrutura atual da aplicacao.
+
+### Linguagens de programacao utilizadas
+
+- HTML, para a estruturacao das paginas da interface.
+- CSS, para a estilizacao visual e responsividade.
+- TypeScript, para a configuracao do servidor local e recursos de desenvolvimento.
 
 | Categoria | Tecnologia | Finalidade no projeto |
 | --- | --- | --- |
-| Front-end | React | Construcao da interface da aplicacao |
-| Linguagem | TypeScript | Tipagem estatica e maior seguranca no desenvolvimento |
-| Build e desenvolvimento | Vite | Ambiente de desenvolvimento e empacotamento |
-| Roteamento | React Router DOM | Navegacao entre paginas e fluxos da aplicacao |
-| Estilo | Tailwind CSS | Estruturacao visual e estilizacao da interface |
-| Animacoes | Framer Motion | Transicoes e interacoes visuais |
-| Icones | Lucide React | Composicao visual de elementos de interface |
-| Back-end local | Express | Servidor local para execucao da aplicacao |
-| Estado da aplicacao | React Context API | Gerenciamento de estado global |
-| Dados de prototipo | Arquivos mock locais | Simulacao de usuarios, filmes, chats e matches |
+| Estrutura da interface | HTML | Montagem das paginas e telas da aplicacao |
+| Estilo | CSS | Estilizacao visual, layout e responsividade |
+| Linguagem de suporte | TypeScript | Implementacao e manutencao do servidor local |
+| Servidor local | Node.js + Express | Execucao local da aplicacao e exposicao de endpoints simples |
+| Desenvolvimento e build | Vite | Servir a aplicacao multipagina em ambiente de desenvolvimento e gerar build |
 
 ## 7. Estrutura do Projeto
 
-A organizacao atual do repositorio segue uma divisao simples entre interface, dados simulados, estado global e servidor local:
+A organizacao atual do repositorio segue uma divisao simples entre paginas estaticas, estilos compartilhados e servidor local:
 
 ```text
 dtf/
-|- src/
-|  |- components/   # Componentes reutilizaveis da interface
-|  |- context/      # Contexto global e regras principais da aplicacao
-|  |- data/         # Dados simulados utilizados no prototipo
-|  |- pages/        # Paginas e telas principais do sistema
-|  |- types/        # Tipagens e contratos de dados
-|  |- App.tsx       # Configuracao principal de rotas e fluxo da aplicacao
-|  |- index.css     # Estilos globais
-|  `- main.tsx      # Ponto de entrada do front-end
-|- server.ts        # Servidor local com Express e integracao ao Vite
-|- package.json     # Dependencias, scripts e metadados do projeto
-|- tsconfig.json    # Configuracao do TypeScript
-|- vite.config.ts   # Configuracao do Vite
-`- README.md        # Documentacao principal do projeto
+|- index.html                 # Tela inicial / splash
+|- login.html                # Tela inicial de login
+|- login-password.html       # Etapa de senha
+|- onboarding-step-1.html    # Onboarding etapa 1
+|- onboarding-step-2.html    # Onboarding etapa 2
+|- onboarding-step-3.html    # Onboarding etapa 3
+|- onboarding-step-4.html    # Onboarding etapa 4
+|- onboarding-result.html    # Resultado do perfil
+|- onboarding-movies.html    # Recomendacoes iniciais de filmes
+|- onboarding-matches.html   # Tela inicial de matches
+|- home.html                 # Tela principal
+|- feed.html                 # Tela de recomendacoes
+|- matches.html              # Lista de conversas
+|- profile.html              # Perfil do usuario atual
+|- profile-sofia.html        # Perfil exemplo de outro usuario
+|- chat.html                 # Tela de conversa
+|- styles.css                # Estilos globais compartilhados
+|- server.ts                 # Servidor local com Express e integracao ao Vite
+|- package.json              # Dependencias, scripts e metadados do projeto
+|- tsconfig.json             # Configuracao do TypeScript
+|- vite.config.ts            # Configuracao do Vite
+`- README.md                 # Documentacao principal do projeto
 ```
+
+Observacao: a pasta `src/` ainda existe no repositorio como material legado da versao anterior, mas nao faz parte da estrutura atualmente utilizada pela aplicacao.
 
 ## 8. Como Executar o Projeto
 

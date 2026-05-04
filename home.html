@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>DTF | Home</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="desktop-sidebar">
+        <div class="desktop-brand">
+          <h1 class="brand-title">DTF</h1>
+        </div>
+
+        <nav class="desktop-nav">
+          <a class="desktop-nav__link desktop-nav__link--active" href="home.html">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 10.5 12 3l9 7.5"></path>
+              <path d="M5 9.5V21h14V9.5"></path>
+            </svg>
+            <span>In&iacute;cio</span>
+          </a>
+          <a class="desktop-nav__link" href="feed.html">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="4" y="3" width="16" height="18" rx="4"></rect>
+              <path d="m10 8 6 4-6 4V8Z"></path>
+            </svg>
+            <span>Recomenda&ccedil;&otilde;es</span>
+          </a>
+          <a class="desktop-nav__link" href="matches.html">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10Z"></path>
+            </svg>
+            <span>Conversas</span>
+          </a>
+          <a class="desktop-nav__link" href="profile.html">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 21a8 8 0 1 0-16 0"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+            <span>Perfil</span>
+          </a>
+        </nav>
+
+        <div class="desktop-user">
+          <img class="desktop-user__avatar" src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=150&q=80" alt="Cinefilo" />
+          <div>
+            <p class="desktop-user__name">Cinefilo</p>
+            <p class="desktop-user__meta">Rom&acirc;ntico Idealista</p>
+          </div>
+        </div>
+      </aside>
+
+      <div class="app-stage">
+        <header class="mobile-header">
+          <img class="logo logo--small" src="https://i.postimg.cc/GpHmXR5D/Design-sem-nome.png" alt="DTF" />
+        </header>
+
+        <main class="app-main">
+          <section class="app-page">
+            <div class="story-row" style="margin-bottom: 30px;">
+              <div class="story">
+                <div class="story__frame story__frame--self">
+                  <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=150&q=80" alt="Sua story" />
+                  <span class="story__add">+</span>
+                </div>
+                <span class="story__label">Your Story</span>
+              </div>
+
+              <a class="story" href="profile-sofia.html">
+                <div class="story__frame">
+                  <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80" alt="Sofia" />
+                </div>
+                <span class="story__label">Sofia</span>
+              </a>
+
+              <a class="story" href="profile-sofia.html">
+                <div class="story__frame story__frame--alt">
+                  <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&q=80" alt="Lucas" />
+                </div>
+                <span class="story__label">Lucas</span>
+              </a>
+
+              <a class="story" href="profile-sofia.html">
+                <div class="story__frame">
+                  <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80" alt="Elena" />
+                </div>
+                <span class="story__label">Elena</span>
+              </a>
+            </div>
+
+            <input class="tabs-input" type="radio" name="home-tab" id="home-feed" />
+            <input class="tabs-input" type="radio" name="home-tab" id="home-community" checked />
+
+            <div class="tab-switch">
+              <label for="home-feed">Feed</label>
+              <label for="home-community">Community</label>
+            </div>
+
+            <div class="home-panels">
+              <section class="panel panel--community">
+                <article class="feature-card">
+                  <div class="feature-card__cluster">
+                    <img class="one" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80" alt="Sofia" />
+                    <img class="two" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&q=80" alt="Lucas" />
+                    <img class="three" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80" alt="Elena" />
+                    <img class="four" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=150&q=80" alt="Ayla" />
+                    <img class="five" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=150&q=80" alt="Noah" />
+                  </div>
+
+                  <div class="feature-card__footer">
+                    <div>
+                      <h2 class="feature-card__title">CineClub</h2>
+                      <p class="feature-card__meta">Comunidade</p>
+                    </div>
+                    <a class="button button--secondary" style="width: auto; min-height: 48px; padding-inline: 22px;" href="#">Entrar agora</a>
+                  </div>
+                </article>
+
+                <article class="mini-card" style="margin-top: 24px;">
+                  <div style="position: relative; z-index: 1;">
+                    <h2 class="mini-card__title">Tend&ecirc;ncias</h2>
+                    <p class="mini-card__meta" style="color: rgba(23, 23, 27, 0.62);">Filmes em alta esta semana</p>
+                    <div class="poster-fan">
+                      <div class="poster-fan__item">
+                        <img src="https://picsum.photos/seed/movie1/200/300" alt="Poster 1" />
+                      </div>
+                      <div class="poster-fan__item">
+                        <img src="https://picsum.photos/seed/movie2/200/300" alt="Poster 2" />
+                      </div>
+                      <div class="poster-fan__item">
+                        <img src="https://picsum.photos/seed/movie3/200/300" alt="Poster 3" />
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              </section>
+
+              <section class="panel panel--feed">
+                <div class="post-list">
+                  <article class="post-card">
+                    <div class="post-card__header">
+                      <div class="user-chip">
+                        <img class="user-chip__avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80" alt="Sofia" />
+                        <div>
+                          <p class="user-chip__name">Sofia</p>
+                          <p class="user-chip__meta">Rom&acirc;ntico Idealista</p>
+                        </div>
+                      </div>
+                      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="5" cy="12" r="1.5"></circle>
+                        <circle cx="12" cy="12" r="1.5"></circle>
+                        <circle cx="19" cy="12" r="1.5"></circle>
+                      </svg>
+                    </div>
+
+                    <div class="post-card__media">
+                      <img src="https://th.bing.com/th/id/R.41007a812e0d1f2ab26c516e7129afee?rik=5LtZ2a6SpTkDJQ&riu=http%3a%2f%2fwww.impawards.com%2f2013%2fposters%2fher_xlg.jpg&ehk=F62tC47zAvlYnfYFz5wb4bPdcgL7sXK6JGG02z284MU%3d&risl=&pid=ImgRaw&r=0" alt="Her" />
+                      <div class="post-card__gradient">
+                        <h3 class="post-card__title">Her</h3>
+                        <p class="post-card__meta">2013 &#8226; Romance, Fic&ccedil;&atilde;o, Drama</p>
+                      </div>
+                    </div>
+
+                    <div class="post-card__body">
+                      <div class="post-actions">
+                        <div class="post-actions__group">
+                          <a class="action-link action-link--accent" href="#">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                              <path d="m12 21-1.8-1.7C5.2 14.7 2 11.8 2 8.2 2 5.5 4.1 3.5 6.8 3.5c1.7 0 3.3.8 4.2 2.1.9-1.3 2.5-2.1 4.2-2.1C17.9 3.5 20 5.5 20 8.2c0 3.6-3.2 6.5-8.2 11.1L12 21Z" fill="currentColor" stroke="none"></path>
+                            </svg>
+                          </a>
+                          <a class="action-link" href="#comments-post-1">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10Z"></path>
+                            </svg>
+                            <span>1</span>
+                          </a>
+                          <a class="action-link" href="#">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                              <path d="m22 2-7 20-4-9-9-4Z"></path>
+                              <path d="M22 2 11 13"></path>
+                            </svg>
+                          </a>
+                        </div>
+                        <a class="action-link action-link--saved" href="#">
+                          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M6 3h12v18l-6-4-6 4V3Z" fill="currentColor" stroke="none"></path>
+                          </svg>
+                        </a>
+                      </div>
+
+                      <p class="post-likes">124 curtidas</p>
+                      <p class="post-caption"><strong>Sofia</strong> Acabei de assistir Her e estou sem palavras. A fotografia &eacute; incr&iacute;vel!</p>
+                      <p class="post-time">2h atr&aacute;s</p>
+                    </div>
+                  </article>
+
+                  <article class="post-card">
+                    <div class="post-card__header">
+                      <div class="user-chip">
+                        <img class="user-chip__avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&q=80" alt="Lucas" />
+                        <div>
+                          <p class="user-chip__name">Lucas</p>
+                          <p class="user-chip__meta">Explorador Existencial</p>
+                        </div>
+                      </div>
+                      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="5" cy="12" r="1.5"></circle>
+                        <circle cx="12" cy="12" r="1.5"></circle>
+                        <circle cx="19" cy="12" r="1.5"></circle>
+                      </svg>
+                    </div>
+
+                    <div class="post-card__media">
+                      <img src="https://i0.wp.com/cinemaepixels.com.br/wp-content/uploads/2023/03/tudo-ao-mesmo-lugar-ao-mesmo-tempo-cartaz-1-e1678152680337.jpg?resize=500%2C480&ssl=1" alt="Tudo em Todo o Lugar ao Mesmo Tempo" />
+                      <div class="post-card__gradient">
+                        <h3 class="post-card__title">Tudo em Todo o Lugar ao Mesmo Tempo</h3>
+                        <p class="post-card__meta">2022 &#8226; A&ccedil;&atilde;o, Aventura, Fic&ccedil;&atilde;o</p>
+                      </div>
+                    </div>
+
+                    <div class="post-card__body">
+                      <div class="post-actions">
+                        <div class="post-actions__group">
+                          <a class="action-link" href="#">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                              <path d="m12 21-1.8-1.7C5.2 14.7 2 11.8 2 8.2 2 5.5 4.1 3.5 6.8 3.5c1.7 0 3.3.8 4.2 2.1.9-1.3 2.5-2.1 4.2-2.1C17.9 3.5 20 5.5 20 8.2c0 3.6-3.2 6.5-8.2 11.1L12 21Z"></path>
+                            </svg>
+                          </a>
+                          <a class="action-link" href="#comments-post-2">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10Z"></path>
+                            </svg>
+                          </a>
+                          <a class="action-link" href="#">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                              <path d="m22 2-7 20-4-9-9-4Z"></path>
+                              <path d="M22 2 11 13"></path>
+                            </svg>
+                          </a>
+                        </div>
+                        <a class="action-link" href="#">
+                          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M6 3h12v18l-6-4-6 4V3Z"></path>
+                          </svg>
+                        </a>
+                      </div>
+
+                      <p class="post-likes">89 curtidas</p>
+                      <p class="post-caption"><strong>Lucas</strong> Multiverso da loucura real. Melhor filme do ano? Sim ou com certeza?</p>
+                      <p class="post-time">4h atr&aacute;s</p>
+                    </div>
+                  </article>
+
+                  <article class="post-card">
+                    <div class="post-card__header">
+                      <div class="user-chip">
+                        <img class="user-chip__avatar" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80" alt="Elena" />
+                        <div>
+                          <p class="user-chip__name">Elena</p>
+                          <p class="user-chip__meta">Amante de Hist&oacute;rias Intensas</p>
+                        </div>
+                      </div>
+                      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="5" cy="12" r="1.5"></circle>
+                        <circle cx="12" cy="12" r="1.5"></circle>
+                        <circle cx="19" cy="12" r="1.5"></circle>
+                      </svg>
+                    </div>
+
+                    <div class="post-card__media">
+                      <img src="https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg" alt="Interestelar" />
+                      <div class="post-card__gradient">
+                        <h3 class="post-card__title">Interestelar</h3>
+                        <p class="post-card__meta">2014 &#8226; Aventura, Drama, Fic&ccedil;&atilde;o</p>
+                      </div>
+                    </div>
+
+                    <div class="post-card__body">
+                      <div class="post-actions">
+                        <div class="post-actions__group">
+                          <a class="action-link" href="#">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                              <path d="m12 21-1.8-1.7C5.2 14.7 2 11.8 2 8.2 2 5.5 4.1 3.5 6.8 3.5c1.7 0 3.3.8 4.2 2.1.9-1.3 2.5-2.1 4.2-2.1C17.9 3.5 20 5.5 20 8.2c0 3.6-3.2 6.5-8.2 11.1L12 21Z"></path>
+                            </svg>
+                          </a>
+                          <a class="action-link" href="#comments-post-2">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10Z"></path>
+                            </svg>
+                          </a>
+                          <a class="action-link" href="#">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                              <path d="m22 2-7 20-4-9-9-4Z"></path>
+                              <path d="M22 2 11 13"></path>
+                            </svg>
+                          </a>
+                        </div>
+                        <a class="action-link" href="#">
+                          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M6 3h12v18l-6-4-6 4V3Z"></path>
+                          </svg>
+                        </a>
+                      </div>
+
+                      <p class="post-likes">256 curtidas</p>
+                      <p class="post-caption"><strong>Elena</strong> Interestelar me faz chorar toda vez. A trilha sonora do Hans Zimmer &eacute; de outro mundo.</p>
+                      <p class="post-time">6h atr&aacute;s</p>
+                    </div>
+                  </article>
+                </div>
+              </section>
+            </div>
+          </section>
+        </main>
+
+        <nav class="bottom-nav" aria-label="Navegacao principal">
+          <a class="bottom-nav__link bottom-nav__link--active" href="home.html" aria-label="Inicio">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 10.5 12 3l9 7.5"></path>
+              <path d="M5 9.5V21h14V9.5"></path>
+            </svg>
+          </a>
+          <a class="bottom-nav__link" href="feed.html" aria-label="Recomendacoes">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="4" y="3" width="16" height="18" rx="4"></rect>
+              <path d="m10 8 6 4-6 4V8Z"></path>
+            </svg>
+          </a>
+          <a class="bottom-nav__link" href="matches.html" aria-label="Conversas">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10Z"></path>
+            </svg>
+          </a>
+          <a class="bottom-nav__link" href="profile.html" aria-label="Perfil">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 21a8 8 0 1 0-16 0"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+          </a>
+        </nav>
+      </div>
+    </div>
+
+    <div id="comments-post-1" class="modal">
+      <a class="modal__backdrop" href="#"></a>
+      <section class="modal__card">
+        <div class="comment-sheet__header">
+          <h2 class="sheet-title">Coment&aacute;rios</h2>
+          <a class="search-pill" href="#" aria-label="Fechar">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M18 6 6 18"></path>
+              <path d="m6 6 12 12"></path>
+            </svg>
+          </a>
+        </div>
+        <div class="sheet-body">
+          <article class="comment">
+            <img class="comment__avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&q=80" alt="Lucas" />
+            <div>
+              <p class="comment__name">Lucas <span class="comment__time">30m atr&aacute;s</span></p>
+              <p class="comment__text">Filme sensacional! Uma das melhores atua&ccedil;&otilde;es do Joaquin Phoenix.</p>
+            </div>
+          </article>
+        </div>
+        <div class="sheet-footer">
+          <div class="comment-form">
+            <img class="comment__avatar" src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=150&q=80" alt="Cinefilo" />
+            <div class="comment-form__input">
+              <input type="text" value="Adicione um comentario..." />
+              <span class="comment-form__send">
+                <svg class="icon icon--small" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="m22 2-7 20-4-9-9-4Z"></path>
+                  <path d="M22 2 11 13"></path>
+                </svg>
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div id="comments-post-2" class="modal">
+      <a class="modal__backdrop" href="#"></a>
+      <section class="modal__card">
+        <div class="comment-sheet__header">
+          <h2 class="sheet-title">Coment&aacute;rios</h2>
+          <a class="search-pill" href="#" aria-label="Fechar">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M18 6 6 18"></path>
+              <path d="m6 6 12 12"></path>
+            </svg>
+          </a>
+        </div>
+        <div class="sheet-body">
+          <p class="comment__text" style="text-align: center; color: #9ca3af;">Nenhum coment&aacute;rio ainda. Seja o primeiro a comentar!</p>
+        </div>
+        <div class="sheet-footer">
+          <div class="comment-form">
+            <img class="comment__avatar" src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=150&q=80" alt="Cinefilo" />
+            <div class="comment-form__input">
+              <input type="text" value="Adicione um comentario..." />
+              <span class="comment-form__send">
+                <svg class="icon icon--small" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="m22 2-7 20-4-9-9-4Z"></path>
+                  <path d="M22 2 11 13"></path>
+                </svg>
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>
